@@ -5,6 +5,7 @@ import SearchContactComponent from './search.component';
 
 const mapStateToProps = state => ({
   query: state.contactsSearch,
+  placeholder: 'Search in contacts by name, address, email or phone',
 });
 
 const mapDispatchToProps = dispatch => ({
